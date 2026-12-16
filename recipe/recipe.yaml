@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tabpfn
-  version: "10.4.0"
+  version: "10.5.0"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/tabpfn-${{ version }}.tar.gz
-  sha256: f3711581b63d90f1f977e1d28c169ded150310fc9d50741102d84ba30554100e
+  sha256: 6a3190aaa228cc1f851dd99a7742abace9166875238bebb06fb679c9bc98a745
 
 build:
   number: 0
